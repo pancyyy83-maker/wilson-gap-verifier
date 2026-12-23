@@ -1,0 +1,21 @@
+cff-version: "1.2.0"
+message: "Please cite this release when using the software or data."
+title: "Wilson gap verifier"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Pan"
+    given-names: "Chenyang"
+    affiliation: "Benxu Ket"
+url: "https://benxuket.com/research.html"
+license:
+  - MIT
+  - CC-BY-4.0
+abstract: >
+  A Python verifier, witnesses and tests for 17 Wilson transfer gap calculations
+  on finite open SU(2) lattices. The software is MIT licensed. The accompanying
+  data and documentation are licensed under CC BY 4.0.
+keywords:
+  - "lattice gauge theory"
+  - "spectral gaps"
+  - "interval arithmetic"
