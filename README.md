@@ -37,7 +37,11 @@ python -I -B verify.py certificates/grid3_fail_a.json certificates/grid3_fail_b.
 
 [Method](METHOD.md) describes the basis, rounding and omitted-state estimates. The included checks cover finite examples, including small instances using independently computed quantities and tests of modified input. This is a research prototype with AI-assisted code development. It has not undergone independent peer review. The calculations concern finite lattices at fixed spacing. They do not establish a continuum or infinite-volume mass gap. The package replays existing witnesses and omits the candidate generator.
 
-Pan Chenyang, Benxu Ket (本序矢量), 2026. *Wilson gap verifier*, version 1.0.0. [Citation metadata](CITATION.cff).
+## Citation
+
+Pan, C. (2026). *Wilson gap verifier* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25570758](https://doi.org/10.5281/zenodo.25570758)
+
+The [Zenodo archive](https://zenodo.org/records/25570758) preserves the original ZIP for all 17 cases. [Citation metadata](CITATION.cff) credits Pan Chenyang, Benxu Ket (本序矢量).
 
 - All Python source and tests are distributed under the [MIT License](LICENSE).
 - The numerical certificates, tables and documentation are distributed under [CC BY 4.0](LICENSE-DATA.md).

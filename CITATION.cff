@@ -3,6 +3,9 @@ message: "Please cite this release when using the software or data."
 title: "Wilson gap verifier"
 type: software
 version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25570758"
+repository-code: "https://github.com/pancyyy83-maker/wilson-gap-verifier"
 authors:
   - family-names: "Pan"
     given-names: "Chenyang"
